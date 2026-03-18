@@ -35,8 +35,6 @@ local function changeText(v)
             end
             if v.Text == "$40M" then
                 v.Text = "$750B"
-            if v.Text == "$2.2M/s" then
-                v.Text = "67/s"
             end
 
         end
